@@ -1,0 +1,11 @@
+from graphics import *
+def main():
+    win = GraphWin("Tic-Tac-Toe", 400, 400)
+    input()
+    win.setBackground("green")
+    center = Point(200, 200)
+    line = Line(center, 50)
+    line.draw(win)
+    line = Line(0, 0)
+    line.draw(win)
+main()
